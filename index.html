@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bathroom Remodeling | Deep Blue Theme</title>
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; scroll-behavior: smooth; }
+    body { color: #333; background: #fff; overflow-x: hidden; }
+    header {
+  border-bottom: 1px solid #ececec;
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  padding: 16px 6%; /* upar niche 16px, left-right 6% andar */
+}
+
+.header-grid {
+  display: flex;
+  justify-content: space-between; /* logo left, call button right */
+  align-items: center;
+  
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  font-weight: 800;
+  font-size: 20px;
+  color: #222;
+}
+
+.logo img{
+  height: 60px;
+}
+.call {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  padding: 10px 18px;
+  border: 2px solid #1F4F8A;
+  color: #1F4F8A;
+  border-radius: 10px;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.call i {
+  font-size: 20px;
+  color: #1F4F8A; /* Normal state */
+  transition: 0.3s;
+}
+
+.call:hover {
+  background: #1F4F8A;
+  color: #fff; /* Text white */
+}
+
+.call:hover i {
+  color: #fff; /* Icon white */
+}
+
+
+
+    
+    /* ---------- HERO SECTION ---------- */
+    .hero {
+      position: relative;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 5rem 8%;
+      min-height: 90vh;
+      /* background: linear-gradient(135deg, #0A2540 50%, #102F58 100%); */
+      color: Black;
+      overflow: hidden;
+      flex-wrap: wrap;
+    }
+
+    /* Bubbles Background */
+    .bubble {
+      position: absolute;
+      bottom: -100px;
+      background: rgba(0, 60, 255, 0.411);
+      border-radius: 50%;
+      animation: rise 18s infinite ease-in;
+      z-index: 1;
+    }
+    /* Unique, positions & delays */
+.bubble:nth-child(1) {
+  width: 90px;
+  height: 90px;
+  left: 5%;
+  animation-delay: 0s;
+}
+
+.bubble:nth-child(2) {
+  width: 60px;
+  height: 60px;
+  left: 22%;
+  animation-delay: 2s;
+}
+
+.bubble:nth-child(3) {
+  width: 110px;
+  height: 110px;
+  left: 38%;
+  animation-delay: 1.5s;
+}
+
+.bubble:nth-child(4) {
+  width: 45px;
+  height: 45px;
+  left: 55%;
+  animation-delay: 6s;
+}
+
+.bubble:nth-child(5) {
+  width: 80px;
+  height: 80px;
+  left: 68%;
+  animation-delay: 1s;
+}
+
+.bubble:nth-child(6) {
+  width: 35px;
+  height: 35px;
+  left: 78%;
+  animation-delay: 3.5s;
+}
+
+.bubble:nth-child(7) {
+  width: 100px;
+  height: 100px;
+  left: 88%;
+  animation-delay: 5.5s;
+}
+
+.bubble:nth-child(8) {
+  width: 55px;
+  height: 55px;
+  left: 95%;
+  animation-delay: 7s;
+}
+    @keyframes rise {0%{bottom:-110px;opacity:0.4;}50%{opacity:0.9;}100%{bottom:110%;opacity:0;}}
+
+    .hero-content {
+      max-width: 50%;
+      z-index: 2;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      color: #1F4F8A;
+      line-height: 1.2;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      line-height: 1.7;
+      color: black;
+      margin-bottom: 2rem;
+    }
+
+    /* Ripple CTA Button */
+    .cta {
+      position: relative;
+      background: #FF5722;
+      color: #fff;
+      padding: 1rem 2.5rem;
+      border-radius: 10px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      overflow: hidden;
+      transition: 0.3s;
+      box-shadow: 0 0 25px rgba(255, 87, 34, 0.4);
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .cta::before {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      background: rgba(255,255,255,0.4);
+      width: 0;
+      height: 0;
+      opacity: 0;
+      animation: none;
+    }
+
+    .cta:hover::before {
+      animation: rippleShadow 1.5s ease-out infinite;
+    }
+
+    @keyframes rippleShadow {
+      0% {width: 0; height: 0; opacity: 0.8;}
+      50% {width: 200%; height: 200%; opacity: 0.3;}
+      100% {width: 250%; height: 250%; opacity: 0;}
+    }
+
+    .cta:hover {
+      transform: translateY(-3px);
+    }
+
+    .btn-green{
+      background:#28a745;color:#fff;padding:18px 42px;
+      border:none;border-radius:10px;font-size:20px;
+      text-decoration:none;display:inline-block;transition:0.3s;
+      box-shadow:0 6px 18px rgba(40,167,69,0.3);
+    }
+    .btn-green:hover{background:#218838;transform:scale(1.05);}
+
+    /* Pulse Animation */
+    .pulse{animation:pulse 1.8s infinite;}
+    @keyframes pulse {
+      0%{box-shadow:0 0 0 0 rgba(40,167,69,0.5);}
+      70%{box-shadow:0 0 0 15px rgba(40,167,69,0);}
+      100%{box-shadow:0 0 0 0 rgba(40,167,69,0);}
+    }
+    /* Right Images */
+    .hero-images {
+      position: relative;
+      width: 45%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 2;
+    }
+
+    .hero-images img {
+      position: absolute;
+      width: 220px;
+      height: 280px;
+      object-fit: cover;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+      transition: transform 0.4s;
+    }
+
+    .img-center { z-index: 3; transform: rotate(0deg); }
+    .img-left { left: -60px; transform: rotate(-10deg); }
+    .img-right { right: -60px; transform: rotate(10deg); }
+
+    .hero-images img:hover {
+      transform: scale(1.05);
+      z-index: 5;
+    }
+
+    /* ---------- SERVICES SECTION ----------
+    section { padding: 4rem 8%; }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .service-card {
+      background: #fff;
+      padding: 2rem;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      transition: 0.4s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-7px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    .service-card i {
+      font-size: 2rem;
+      color: #FF5722;
+      margin-bottom: 1rem;
+    } */
+
+/* ---------- HOW IT WORKS SECTION ---------- */
+.how-it-works {
+  background: linear-gradient(135deg, #f7faff, #eaf2fb);
+  text-align: center;
+  padding: 4rem 8%;
+}
+
+.how-it-works h2 {
+  color: #0A2540;
+  font-size: 2.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.how-it-works .subtitle {
+  color: #555;
+  margin-bottom: 3rem;
+}
+
+.timeline {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 2rem;
+  position: relative;
+}
+
+.step {
+  background: #fff;
+  border-radius: 12px;
+  padding: 2rem 1.5rem;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  position: relative;
+  transition: 0.4s;
+}
+
+.step:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.icon {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 1rem;
+  background: #1F4F8A;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.6rem;
+  box-shadow: 0 0 20px rgba(34, 86, 255, 0.3);
+}
+
+.step h3 {
+  color: #0A2540;
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;
+}
+
+.step p {
+  color: #666;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+@media(max-width: 700px) {
+  .how-it-works { padding: 3rem 5%; }
+  .timeline { grid-template-columns: 1fr; }
+  .step { padding: 1.8rem; }
+}
+
+
+    
+    /* ---------- TESTIMONIALS SECTION ---------- */
+    .testimonials {
+      background: #f5f7fa;
+      padding: 4rem 8%;
+      text-align: center;
+    }
+
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .testimonial-card {
+      background: #fff;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .testimonial-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .testimonial-card img {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      margin-bottom: 1rem;
+    }
+
+    .stars {
+      color: #FFD700;
+      margin-bottom: 0.5rem;
+    }
+
+    /* ---------- CTA SECTION ---------- */
+    .cta-section {
+      background: linear-gradient(135deg, #0A2540, #102F58);
+      color: #fff;
+      text-align: center;
+      padding: 4rem 2rem;
+    }
+
+    .cta-section p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+      color: #e0e0e0;
+      max-width: 700px;
+      margin-inline: auto;
+    }
+
+    /* ---------- FOOTER ---------- */
+    footer {
+      background: #081A33;
+      color: #fff;
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.9rem;
+    }
+
+    /* ---------- RESPONSIVE MEDIA QUERIES ---------- */
+    @media(max-width: 1024px) {
+      .hero { padding: 4rem 6%; }
+      .hero-content { max-width: 55%; }
+      .hero h1 { font-size: 2.5rem; }
+      .hero-images img { width: 180px; height: 240px; }
+    }
+
+    @media(max-width: 900px) {
+      .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 3rem 5%;
+      }
+      .hero-content { max-width: 100%; margin-bottom: 2rem; }
+      .hero-images { width: 100%; display: flex; gap: 1rem; position: relative; }
+      .hero-images img {
+        position: relative;
+       
+        width: 120px;
+        height: 180px;
+      }
+      .img-center { z-index: 3; transform: rotate(0deg); }
+    .img-left { left: 10px !important; transform: rotate(-10deg); }
+    .img-right { right: 10px !important; transform: rotate(10deg); }
+    }
+
+    @media(max-width: 600px) {
+      .hero { padding: 3rem 1.5rem; }
+      .hero h1 { font-size: 2rem; }
+      .hero p { font-size: 1rem; }
+      .cta { font-size: 1rem; padding: 0.9rem 2rem; }
+      .services, .testimonial-grid { grid-template-columns: 1fr; }
+      .hero-images img { width: 150px; height: 190px; }
+    }
+
+  </style>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+  <header>
+    <div class="wrap header-grid">
+      <div class="logo">
+        <img width="215" height="67" src="https://quotes.billy.com/wp-content/uploads/2025/06/logo-3.png" alt="HVAC Logo">
+      </div>
+      <a class="call" href="tel:+13214618656">
+        <i class="fa-solid fa-phone"></i>
+        (321) 461-8656
+      </a>
+      
+    </div>
+  </header>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+
+    <div class="hero-content">
+      <h1><strong>Transform Your Bathroom with Modern Elegance</strong></h1>
+      <p>We bring your dream bathroom to life with luxury materials, expert craftsmanship, and stress-free remodeling.</p>
+      <a href="tel:+18001234567" class="btn-green pulse">Call Now</a>
+    </div>
+
+    <div class="hero-images">
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" class="img-left" alt="">
+      <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a" class="img-center" alt="">
+      <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c" class="img-right" alt="">
+    </div>
+  </section>
+  <!-- HOW IT WORKS -->
+  <section class="how-it-works">
+    <h2>How It Works</h2>
+    <p class="subtitle">A simple and transparent process from consultation to completion.</p>
+
+    <div class="timeline">
+      <div class="step">
+        <div class="icon"><i class="fa-solid fa-phone-volume"></i></div>
+        <h3>Step 1: Consultation</h3>
+        <p>Call us to discuss your ideas, goals, and style preferences.</p>
+      </div>
+
+      <div class="step">
+        <div class="icon"><i class="fa-solid fa-pen-ruler"></i></div>
+        <h3>Step 2: Design & Plan</h3>
+        <p>Our experts design a 3D plan that fits your taste and budget.</p>
+      </div>
+
+      <div class="step">
+        <div class="icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+        <h3>Step 3: Remodel</h3>
+        <p>We handle the remodeling with precision and attention to detail.</p>
+      </div>
+
+      <div class="step">
+        <div class="icon"><i class="fa-solid fa-star"></i></div>
+        <h3>Step 4: Final Reveal</h3>
+        <p>Step into your newly transformed, luxurious bathroom.</p>
+      </div>
+    </div>
+  </section>
+  <!-- SERVICES -->
+  <!-- <section class="services">
+    <div class="service-card">
+      <i class="fa-solid fa-bath"></i>
+      <h3>Custom Layouts</h3>
+      <p>Design every inch of your space with layouts tailored to your needs.</p>
+    </div>
+    <div class="service-card">
+      <i class="fa-solid fa-shower"></i>
+      <h3>Premium Fixtures</h3>
+      <p>Choose from luxury faucets, showers, and cabinets built to last.</p>
+    </div>
+    <div class="service-card">
+      <i class="fa-solid fa-border-all"></i>
+      <h3>Elegant Tiling</h3>
+      <p>Modern tiles that redefine your bathroom’s look and feel.</p>
+    </div>
+  </section> -->
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <h2>What Our Clients Say</h2>
+    <div class="testimonial-grid">
+      <div class="testimonial-card">
+        <img src="https://i.pravatar.cc/70?img=1" alt="">
+        <div class="stars">★★★★★</div>
+        <p>“Absolutely stunning remodel! Exceeded all expectations.”</p>
+        <strong>- Emily R.</strong>
+      </div>
+      <div class="testimonial-card">
+        <img src="https://i.pravatar.cc/70?img=2" alt="">
+        <div class="stars">★★★★★</div>
+        <p>“Professional, clean, and fast service. My bathroom feels brand new!”</p>
+        <strong>- John D.</strong>
+      </div>
+      <div class="testimonial-card">
+        <img src="https://i.pravatar.cc/70?img=3" alt="">
+        <div class="stars">★★★★☆</div>
+        <p>“Loved the finish and design. Great attention to detail!”</p>
+        <strong>- Olivia M.</strong>
+      </div>
+      <div class="testimonial-card">
+        <img src="https://i.pravatar.cc/70?img=4" alt="">
+        <div class="stars">★★★★★</div>
+        <p>“Best experience ever — from planning to the final reveal.”</p>
+        <strong>- Michael S.</strong>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="cta-section" id="quote">
+    <p>Ready to give your bathroom a luxurious new life? Let’s make it happen today.</p>
+    <a href="#" class="cta">Request a Free Quote</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2025 Bathroom Remodeling Co. | Designed by Abdul Mueed
+  </footer>
+
+</body>
+</html>
